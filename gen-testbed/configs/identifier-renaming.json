@@ -1,0 +1,5 @@
+{
+  "identifierNamesGenerator": "hexadecimal",
+  "renameGlobals": false,
+  "compact": false
+}

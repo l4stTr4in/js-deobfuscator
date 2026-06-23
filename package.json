@@ -1,0 +1,26 @@
+{
+  "name": "js-deobfuscator",
+  "version": "0.1.0",
+  "description": "Multi-pass JavaScript deobfuscation engine (Babel AST) — research/pentest tooling",
+  "main": "src/pipeline.js",
+  "bin": {
+    "deobfuscate": "cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js",
+    "test": "node tests/run.js",
+    "gen": "node gen-testbed/gen-testbed.js",
+    "roundtrip": "node gen-testbed/roundtrip.js",
+    "eval": "node eval/evaluate.js",
+    "semantic": "node eval/semantic.js"
+  },
+  "dependencies": {
+    "@babel/generator": "^7.24.0",
+    "@babel/parser": "^7.24.0",
+    "@babel/traverse": "^7.24.0",
+    "@babel/types": "^7.24.0",
+    "chalk": "^4.1.2",
+    "javascript-obfuscator": "^5.4.3",
+    "terser": "^5.48.0"
+  }
+}

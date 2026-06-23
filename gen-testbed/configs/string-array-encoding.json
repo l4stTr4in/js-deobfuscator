@@ -1,0 +1,7 @@
+{
+  "stringArray": true,
+  "stringArrayEncoding": ["base64"],
+  "stringArrayThreshold": 1,
+  "splitStrings": false,
+  "compact": false
+}

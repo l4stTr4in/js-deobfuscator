@@ -1,0 +1,5 @@
+{
+  "controlFlowFlattening": true,
+  "controlFlowFlatteningThreshold": 1,
+  "compact": false
+}

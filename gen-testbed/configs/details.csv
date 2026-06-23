@@ -1,0 +1,6 @@
+config,identifier_renaming,string_array,string_encoding,control_flow_flattening,dead_code_injection
+identifier-renaming,yes,no,no,no,no
+string-array-encoding,no,yes,base64,no,no
+control-flow-flattening,no,no,no,yes,no
+dead-code-injection,no,yes,no,no,yes
+combined,yes,yes,base64,yes,yes

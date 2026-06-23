@@ -1,0 +1,7 @@
+{
+  "deadCodeInjection": true,
+  "deadCodeInjectionThreshold": 1,
+  "stringArray": true,
+  "stringArrayThreshold": 1,
+  "compact": false
+}
